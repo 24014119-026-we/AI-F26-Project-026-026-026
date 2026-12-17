@@ -1,0 +1,4 @@
+plan_date,slot_order,entry_type,task_id,task_name,subject,task_type,priority_level,priority_score,start_time,end_time,duration_hours,notes
+2026-12-17,1,Study,TSK-001,Calculus III Midterm Quiz 2,Mathematics,Quiz,Critical,81.33,09:00,11:00,2.0,Deadline: 2026-12-18 | Difficulty: Hard
+2026-12-17,2,Break,-,Short Rest & Refresh Break,Wellness,Break,-,0.0,11:00,11:15,0.25,15-minute recovery break between sessions
+2026-12-17,3,Study,TSK-003,Artificial Intelligence Final Exam Prep,Artificial Intelligence,Exam,Critical,78.67,11:15,15:15,4.0,Deadline: 2026-12-20 | Difficulty: Hard
