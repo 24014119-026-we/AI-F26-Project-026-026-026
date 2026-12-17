@@ -4,7 +4,7 @@
 
 | Name | Roll Number | GitHub |
 |---|---|---|
-| Tayyab Ali | 24014119-026 | Add GitHub username |
+| Tayyab Ali | 24014119-026 | 24014119-026-we  |
 | Hussnain | 24014119-028 | Add GitHub username |
 | Hassan Jamil | 24014119-039 | 24014119-026-we |
 
